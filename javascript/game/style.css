@@ -1,0 +1,49 @@
+#top{
+    background-color: navy;
+    color: white;
+    height: 75px;
+    text-align: center;
+}
+#logo{
+    display: flex;
+  justify-content: center; /* centers images horizontally */
+  align-items: center;     /* centers vertically if images have different heights */
+  flex-wrap: wrap;         /* wraps onto new lines on smaller screens */
+  gap: 16px;
+}
+.options{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+*{
+   margin: 0px;
+   padding: 0px;
+   box-sizing: content-box;
+   align-self: center;
+}
+.btn-box{
+    display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 300px;
+}
+#score{
+    display: flex;
+  justify-content: center; /* or center, flex-start, flex-end */
+  align-items: center;
+  gap: 24px;
+}
+#label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+#display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
